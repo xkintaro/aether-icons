@@ -28,14 +28,13 @@
     <a href="#features">Özellikler</a> •
     <a href="#tech">Teknolojiler</a> •
     <a href="#setup">Kurulum</a> •
+    <a href="#gallery">Galeri</a> •
     <a href="#license">Lisans</a>
   </p>
 
   <br />
   <br />
 </div>
-
-<img src="img/20260227183456491.jpg" width="100%" />
 
 ## <a id="demo"></a> 📷 Demo
 
@@ -102,6 +101,10 @@ Projede ayrıca tüm ikonlar arasında arama yapabileceğiniz, her ikonun nasıl
    ```
 
 İkonlar sayfa yüklendiğinde otomatik olarak çizilir. Sayfaya sonradan yeni içerik eklerseniz, o içerikteki ikonları çizmek için `AetherUI.Icons.render()` fonksiyonunu tekrar çağırın.
+
+## <a id="gallery"></a> 🖼️ Galeri
+
+<img src="img/20260227183456491.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 

@@ -28,14 +28,13 @@
     <a href="#features">Features</a> •
     <a href="#tech">Tech</a> •
     <a href="#setup">Setup</a> •
+    <a href="#gallery">Gallery</a> •
     <a href="#license">License</a>
   </p>
 
   <br />
   <br />
 </div>
-
-<img src="img/20260227183456491.jpg" width="100%" />
 
 ## <a id="demo"></a> 📷 Demo
 
@@ -102,6 +101,10 @@ The project also includes a preview page where you can search all icons, see how
    ```
 
 Icons are rendered automatically when the page loads. If you add new content to the page later, call `AetherUI.Icons.render()` again to render its icons.
+
+## <a id="gallery"></a> 🖼️ Gallery
+
+<img src="img/20260227183456491.jpg" />
 
 ## <a id="license"></a> 📄 License
 
