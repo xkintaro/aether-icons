@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="img/favicon.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -57,7 +57,10 @@ Projede ayrıca tüm ikonlar arasında arama yapabileceğiniz, her ikonun nasıl
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`JavaScript` · `SVG` · `HTML` · `CSS`
+- `JavaScript`: simge yükleme ve oluşturma
+- `SVG`: simge biçimi
+- `HTML`: önizleme sayfası
+- `CSS`: önizleme sayfası stili
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -104,7 +107,7 @@ Projede ayrıca tüm ikonlar arasında arama yapabileceğiniz, her ikonun nasıl
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="img/20260227183456491.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 ## <a id="license"></a> 📄 Lisans
 
@@ -113,5 +116,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

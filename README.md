@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="img/favicon.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -57,7 +57,10 @@ The project also includes a preview page where you can search all icons, see how
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`JavaScript` · `SVG` · `HTML` · `CSS`
+- `JavaScript`: icon loading and rendering
+- `SVG`: icon format
+- `HTML`: preview page
+- `CSS`: preview page styling
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -104,7 +107,7 @@ Icons are rendered automatically when the page loads. If you add new content to 
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="img/20260227183456491.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 ## <a id="license"></a> 📄 License
 
@@ -113,5 +116,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
